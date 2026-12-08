@@ -1,0 +1,6 @@
+{
+  "name": "BridgeSpec",
+  "description": "Interactive browser-to-IDE integration architecture workbench and scaffold generator for VS Code, Cursor, and JetBrains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
